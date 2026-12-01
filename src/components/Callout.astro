@@ -1,0 +1,4 @@
+---
+const {title,variant="note"}=Astro.props;
+---
+<aside class:list={["callout","callout--"+variant]}><strong>{title}</strong><div><slot/></div></aside>
