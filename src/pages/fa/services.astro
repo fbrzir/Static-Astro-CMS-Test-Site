@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import SectionHeading from "../../components/SectionHeading.astro";
+import FeatureList from "../../components/FeatureList.astro";
+import services from "../../data/services.json";
+---
+<SiteLayout title="خدمات | فرهاد برزنونی" lang="fa"><section class="page-shell editorial-page"><p class="eyebrow">راه‌های همکاری</p><h1>تصویرهایی برای روایت‌های معنادار.</h1><p class="lead">مجموعه‌ای از خدمات نمونه که برای آزمایش مدیریت محتوا در CMS قرار گرفته‌اند.</p><SectionHeading lang="fa" eyebrow="زمینه‌های همکاری" title="خدمات منتخب"/><FeatureList items={services.services.map(item=>({title:item.titleFa,text:item.descriptionFa}))}/></section></SiteLayout>
