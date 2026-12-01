@@ -1,0 +1,9 @@
+---
+import SiteLayout from "../../../../layouts/SiteLayout.astro";
+import BlogCard from "../../../../components/BlogCard.astro";
+import {posts} from "../../../../lib/content";
+const localizedTags=["مشاهده","فرایند","عکاسی","خیابان","خاطره","نور","چشم‌انداز"];
+export function getStaticPaths(){return localizedTags.map(tag=>({params:{tag},props:{tag}}));}
+const {tag}=Astro.props;
+---
+<SiteLayout title={"برچسب: "+tag} lang="fa" active="blog"><section class="page-shell archive-page"><p class="eyebrow">وبلاگ / برچسب</p><h1>#{tag}</h1><div class="blog-grid blog-grid--archive">{posts.filter(post=>post.tags.includes(tag)).map(post=><BlogCard post={post} lang="fa"/>)}</div></section></SiteLayout>
