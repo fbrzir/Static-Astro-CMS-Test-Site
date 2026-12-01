@@ -1,0 +1,8 @@
+---
+import SiteLayout from "../../../layouts/SiteLayout.astro";
+import BlogCard from "../../../components/BlogCard.astro";
+import {tags,postsWithTag} from "../../../lib/content";
+export function getStaticPaths(){return tags.filter(tag=>!tag.includes(" ")&&!tag.match(/[\u0600-\u06FF]/)).map(tag=>({params:{tag},props:{tag,posts:postsWithTag(tag)}}));}
+const {tag,posts}=Astro.props;
+---
+<SiteLayout title={"Tag: "+tag} active="blog"><section class="page-shell archive-page"><p class="eyebrow">JOURNAL / TAG</p><h1>#{tag}</h1><div class="blog-grid blog-grid--archive">{posts.map(post=><BlogCard post={post}/>)}</div></section></SiteLayout>
