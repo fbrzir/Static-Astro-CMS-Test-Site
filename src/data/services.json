@@ -1,0 +1,25 @@
+{
+  "services": [
+    {
+      "id": "editorial",
+      "title": "Editorial Photography",
+      "titleFa": "عکاسی تحریریه",
+      "description": "Image-making for stories, publications and cultural projects.",
+      "descriptionFa": "تصویرسازی برای روایت‌ها، نشریات و پروژه‌های فرهنگی."
+    },
+    {
+      "id": "portrait",
+      "title": "Portrait Sessions",
+      "titleFa": "جلسه‌های پرتره",
+      "description": "Natural portraits for artists, makers and independent professionals.",
+      "descriptionFa": "پرتره‌های طبیعی برای هنرمندان و افراد مستقل."
+    },
+    {
+      "id": "visual-research",
+      "title": "Visual Research",
+      "titleFa": "پژوهش بصری",
+      "description": "Long-form image research and documentary visual essays.",
+      "descriptionFa": "پژوهش تصویری بلندمدت و جستارهای مستند."
+    }
+  ]
+}
