@@ -1,0 +1,17 @@
+{
+  "seo": {
+    "titleTemplate": "%s | Farhad Barzanooni",
+    "defaultDescription": "Photography, visual art and field notes.",
+    "robots": "index,follow"
+  },
+  "features": {
+    "blog": true,
+    "search": true,
+    "newsletter": true,
+    "multilingual": true
+  },
+  "contact": {
+    "email": "hello@example.test",
+    "responseTime": "2 business days"
+  }
+}

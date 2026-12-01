@@ -1,0 +1,10 @@
+{
+  "fontFamily": "Vazirmatn",
+  "fontFile": "/fonts/Vazirmatn[wght].woff2",
+  "weights": "100 900",
+  "roles": {
+    "body": "Vazirmatn",
+    "headings": "Vazirmatn",
+    "navigation": "Vazirmatn"
+  }
+}

@@ -1,0 +1,4 @@
+---
+const {lang="en"}=Astro.props;
+---
+<form class="search-panel" action={lang==="fa"?"/fa/search/":"/search/"}><label for="site-search">{lang==="fa"?"جست‌وجو در سایت":"Search the journal and projects"}</label><div><input id="site-search" name="q" type="search" placeholder={lang==="fa"?"عبارت مورد نظر...":"Type a keyword..."}/><button type="submit">{lang==="fa"?"جست‌وجو":"Search"} ↗</button></div></form>

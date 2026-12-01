@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "slug": "photography",
+      "name": "Photography",
+      "nameFa": "عکاسی"
+    },
+    {
+      "slug": "visual-culture",
+      "name": "Visual Culture",
+      "nameFa": "فرهنگ بصری"
+    },
+    {
+      "slug": "notes",
+      "name": "Field Notes",
+      "nameFa": "یادداشت‌ها"
+    }
+  ],
+  "tags": [
+    "observation",
+    "light",
+    "memory",
+    "street",
+    "portrait",
+    "process"
+  ],
+  "posts": [
+    {
+      "slug": "the-art-of-looking",
+      "title": "The Art of Looking",
+      "titleFa": "هنر نگاه‌کردن",
+      "description": "On attention and learning to see familiar things again.",
+      "descriptionFa": "درباره توجه و دوباره دیدن چیزهای آشنا.",
+      "date": "2026-11-21",
+      "category": "photography",
+      "tags": [
+        "observation",
+        "process"
+      ],
+      "cover": "/images/blog/the-art-of-looking.svg",
+      "readTime": "4 min read"
+    },
+    {
+      "slug": "notes-from-the-street",
+      "title": "Notes from the Street",
+      "titleFa": "یادداشت‌هایی از خیابان",
+      "description": "The city as a collection of unfinished moments.",
+      "descriptionFa": "شهر به‌مثابه مجموعه‌ای از لحظه‌های ناتمام.",
+      "date": "2026-11-18",
+      "category": "visual-culture",
+      "tags": [
+        "street",
+        "memory"
+      ],
+      "cover": "/images/blog/notes-from-the-street.svg",
+      "readTime": "5 min read"
+    },
+    {
+      "slug": "between-light-and-memory",
+      "title": "Between Light and Memory",
+      "titleFa": "میان نور و خاطره",
+      "description": "How light can bring a distant place back into the present.",
+      "descriptionFa": "چگونه نور می‌تواند مکانی دور را به اکنون بازگرداند.",
+      "date": "2026-11-14",
+      "category": "notes",
+      "tags": [
+        "light",
+        "memory"
+      ],
+      "cover": "/images/blog/between-light-and-memory.svg",
+      "readTime": "4 min read"
+    },
+    {
+      "slug": "the-patience-of-photography",
+      "title": "The Patience of Photography",
+      "titleFa": "صبوری در عکاسی",
+      "description": "Waiting is a way of paying attention.",
+      "descriptionFa": "انتظار، شکلی از توجه‌کردن است.",
+      "date": "2026-11-08",
+      "category": "photography",
+      "tags": [
+        "process",
+        "observation"
+      ],
+      "cover": "/images/gallery/blue-hour.svg",
+      "readTime": "6 min read"
+    }
+  ]
+}

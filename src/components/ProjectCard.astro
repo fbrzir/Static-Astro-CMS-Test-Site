@@ -1,0 +1,4 @@
+---
+const {project,lang="en"}=Astro.props; const rtl=lang==="fa";
+---
+<a class="project-card" href={rtl?"/fa/projects/"+project.slug+"/":"/projects/"+project.slug+"/"}><div class="project-card__image"><img src={project.cover} alt="" loading="lazy"/><span>↗</span></div><div class="project-card__meta"><span>{rtl?project.categoryFa:project.category}</span><span>{project.year}</span></div><h3>{rtl?project.titleFa:project.title}</h3><p>{rtl?project.summaryFa:project.summary}</p></a>

@@ -1,0 +1,11 @@
+---
+import SiteLayout from "./SiteLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import TagList from "../components/TagList.astro";
+const { title, description, date, category, tags = [], cover, lang = "en" } = Astro.props;
+const rtl = lang === "fa";
+---
+<SiteLayout title={title} description={description} lang={lang} active="blog"><article class="article-shell">
+<Breadcrumbs items={[{label:rtl?"خانه":"Home",url:rtl?"/fa/":"/"},{label:rtl?"وبلاگ":"Journal",url:rtl?"/fa/blog/":"/blog/"},{label:title}]} lang={lang}/>
+<header class="article-header"><p class="eyebrow">{rtl?"یادداشت و روایت":"JOURNAL / FIELD NOTES"}</p><h1>{title}</h1><p class="article-meta">{date} · {category}</p><p class="article-deck">{description}</p></header>
+{cover && <img class="article-cover" src={cover} alt=""/>}<div class="prose"><slot/></div><TagList tags={tags} lang={lang}/></article></SiteLayout>

@@ -1,0 +1,4 @@
+---
+const {lang="en"}=Astro.props; const rtl=lang==="fa";
+---
+<section class="contact-cta"><p class="eyebrow">{rtl?"همکاری و گفت‌وگو":"COLLABORATIONS & CONVERSATIONS"}</p><h2>{rtl?"برای پروژه بعدی با هم صحبت کنیم.":"Have a story worth telling?"}</h2><a class="button button--light" href={rtl?"/fa/contact/":"/contact/"}>{rtl?"ارتباط با من":"Get in touch"} ↗</a></section>

@@ -1,0 +1,8 @@
+---
+import SiteLayout from "./SiteLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+const { project, lang = "en" } = Astro.props; const rtl = lang === "fa";
+---
+<SiteLayout title={rtl?project.titleFa:project.title} description={rtl?project.summaryFa:project.summary} lang={lang} active="projects"><section class="project-detail page-shell">
+<Breadcrumbs items={[{label:rtl?"خانه":"Home",url:rtl?"/fa/":"/"},{label:rtl?"پروژه‌ها":"Projects",url:rtl?"/fa/projects/":"/projects/"},{label:rtl?project.titleFa:project.title}]} lang={lang}/>
+<p class="eyebrow">{rtl?project.categoryFa:project.category} · {project.year}</p><h1>{rtl?project.titleFa:project.title}</h1><p class="lead">{rtl?project.summaryFa:project.summary}</p><img class="project-detail__cover" src={project.cover} alt=""/><slot/></section></SiteLayout>

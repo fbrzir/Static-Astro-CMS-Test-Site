@@ -1,0 +1,20 @@
+{
+  "default": "light",
+  "allowToggle": true,
+  "palettes": [
+    {
+      "id": "forest-atelier",
+      "label": "Forest Atelier",
+      "background": "#f3f0e8",
+      "text": "#252d29",
+      "accent": "#8d7655"
+    },
+    {
+      "id": "midnight-studio",
+      "label": "Midnight Studio",
+      "background": "#151b1b",
+      "text": "#edf0e9",
+      "accent": "#c6a77a"
+    }
+  ]
+}

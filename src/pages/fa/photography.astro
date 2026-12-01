@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro"; import GalleryGrid from "../../components/GalleryGrid.astro"; import home from "../../data/home.json";
+---
+<SiteLayout title="آرشیو عکاسی | فرهاد برزنونی" lang="fa" active="photography"><section class="page-shell archive-page"><p class="eyebrow">گزیده تصویرها / ۱۴۰۳—۱۴۰۵</p><h1>آرشیو عکاسی</h1><p class="lead">چشم‌اندازها، پرتره‌ها و تکه‌هایی مستند از زندگی.</p><GalleryGrid lang="fa" images={[...home.gallery,...home.gallery]}/></section></SiteLayout>

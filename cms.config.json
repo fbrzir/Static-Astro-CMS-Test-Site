@@ -1,0 +1,73 @@
+{
+  "purpose": "cms-test-fixture",
+  "siteName": "Farhad Barzanooni | CMS Test Studio",
+  "framework": "astro",
+  "locales": [
+    "en",
+    "fa"
+  ],
+  "defaultLocale": "en",
+  "media": {
+    "publicDirectory": "public/images",
+    "fontDirectory": "public/fonts",
+    "allowedExtensions": [
+      ".avif",
+      ".gif",
+      ".jpeg",
+      ".jpg",
+      ".png",
+      ".svg",
+      ".webp",
+      ".woff",
+      ".woff2",
+      ".ttf",
+      ".otf",
+      ".mp4",
+      ".webm"
+    ]
+  },
+  "collections": [
+    {
+      "name": "blog-en",
+      "label": "English Blog",
+      "type": "markdown",
+      "path": "src/content/blog/en",
+      "route": "/blog/{slug}/"
+    },
+    {
+      "name": "blog-fa",
+      "label": "وبلاگ فارسی",
+      "type": "markdown",
+      "path": "src/content/blog/fa",
+      "route": "/fa/blog/{slug}/"
+    },
+    {
+      "name": "projects",
+      "label": "Projects",
+      "type": "json",
+      "path": "src/data/projects.json"
+    },
+    {
+      "name": "site-settings",
+      "label": "Site Settings",
+      "type": "json",
+      "path": "src/data/site.json"
+    },
+    {
+      "name": "navigation",
+      "label": "Navigation Menus",
+      "type": "json",
+      "path": "src/data/menus.json"
+    }
+  ],
+  "testScenarios": [
+    "discover",
+    "create-component",
+    "replace-component",
+    "edit-markdown",
+    "edit-json",
+    "media-library",
+    "route-inventory",
+    "production-build"
+  ]
+}

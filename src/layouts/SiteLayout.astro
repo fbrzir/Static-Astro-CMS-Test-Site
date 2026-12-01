@@ -1,0 +1,22 @@
+---
+import "../styles/global.css";
+import "../styles/components.css";
+import "../styles/pages.css";
+import "../styles/blog.css";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import site from "../data/site.json";
+const { title = site.brand.name, description = site.brand.description, lang = "en", active = "" } = Astro.props;
+const rtl = lang === "fa";
+---
+<!doctype html>
+<html lang={lang} dir={rtl ? "rtl" : "ltr"} data-theme="light">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content={description} /><meta name="theme-color" content="#f3f0e8" />
+<title>{title}</title><link rel="icon" type="image/webp" href="/images/icon.webp" />
+<link rel="preload" href="/fonts/Vazirmatn[wght].woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body><a class="skip-link" href="#main-content">{rtl ? "رفتن به محتوای اصلی" : "Skip to content"}</a>
+<SiteHeader lang={lang} active={active} /><div class="utility-controls"><a class="language-switch" href={rtl ? "/" : "/fa/"}>{rtl ? "EN" : "فا"}</a><button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">◐</button></div>
+<main id="main-content"><slot /></main><SiteFooter lang={lang} /><script src="../scripts/site.js"></script></body></html>

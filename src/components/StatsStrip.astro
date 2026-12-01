@@ -1,0 +1,4 @@
+---
+const {stats=[]}=Astro.props;
+---
+<div class="stats-strip">{stats.map(stat=><div><strong>{stat.value}</strong><span>{stat.label}</span></div>)}</div>

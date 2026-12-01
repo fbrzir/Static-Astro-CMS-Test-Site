@@ -1,0 +1,4 @@
+---
+const {items=[],lang="en"}=Astro.props;
+---
+<nav class="breadcrumbs" aria-label={lang==="fa"?"مسیر صفحه":"Breadcrumb"}>{items.map((item,index)=><span>{item.url?<a href={item.url}>{item.label}</a>:<strong>{item.label}</strong>}{index<items.length-1&&<i>/</i>}</span>)}</nav>

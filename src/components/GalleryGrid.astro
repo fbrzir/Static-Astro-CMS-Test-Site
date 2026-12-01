@@ -1,0 +1,4 @@
+---
+const {images=[],lang="en"}=Astro.props;
+---
+<div class="gallery-grid">{images.map((image,index)=><a class="gallery-tile" href={image} target="_blank" rel="noreferrer"><img src={image} alt={lang==="fa"?"تصویر مجموعه "+(index+1):"Portfolio study "+(index+1)} loading="lazy"/><span>0{index+1}</span></a>)}</div>

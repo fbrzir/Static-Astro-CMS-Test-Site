@@ -6,30 +6,21 @@ This test site intentionally resembles the visual direction and information arch
 
 ## What this repository is for
 
-Use this site to test how Static Astro CMS discovers and manages a real Astro project, including:
-
-- Pages and dynamic routes
-- Astro components, layouts, and reusable sections
-- JSON data and Markdown content
-- Blog posts, categories, tags, and archives
-- Navigation menus and site settings
-- Images, SVG artwork, fonts, and other media
-- Stylesheets, scripts, and design tokens
-- Creating, editing, replacing, and reusing components
-- Local content workflows and production static builds
+Use this site to test how Static Astro CMS discovers and manages a real Astro project: pages and dynamic routes, Astro components and layouts, JSON data, Markdown content, blog posts, categories, tags, navigation menus, site settings, images, SVG artwork, fonts, stylesheets, scripts, and reusable sections.
 
 ## Important boundaries
 
 - This repository exists **only for Static Astro CMS testing**.
 - Do not use it as the production source for farhadbarzanooni.ir.
 - Changes here must not modify the original portfolio repository.
-- The copied logo mark, Vazirmatn font, and selected illustrative SVG assets are test fixtures sourced from the original portfolio repository. The font's SIL Open Font License is included alongside the font.
+- The copied logo mark, Vazirmatn font, and selected illustrative SVG assets are test fixtures sourced from the original portfolio repository.
+- The font's SIL Open Font License is included alongside the font.
 - Editorial text and sample projects are demonstration content written for this test site.
 - No CMS admin panel or write API is shipped in the production site. The CMS local studio is a separate development tool.
 
 ## Tech stack
 
-- Astro (static site generation)
+- Astro static site generation
 - TypeScript
 - JSON for structured site data
 - Markdown files for blog content
@@ -86,4 +77,4 @@ public/
 
 ## License and asset notes
 
-The original portfolio's copied font is distributed under the SIL Open Font License 1.1; see `public/fonts/OFL.txt`. Other copied brand/media assets remain included solely as test fixtures and retain their original ownership. Replace or remove them before repurposing this repository for anything beyond CMS testing.
+The copied Vazirmatn font is distributed under the SIL Open Font License 1.1; see `public/fonts/OFL.txt`. Other copied brand/media assets remain included solely as test fixtures and retain their original ownership. Replace or remove them before repurposing this repository for anything beyond CMS testing.

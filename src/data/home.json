@@ -1,0 +1,28 @@
+{
+  "eyebrow": "PHOTOGRAPHY · VISUAL ART · STORIES",
+  "title": "A quiet study of light, people and places.",
+  "titleFa": "مطالعه‌ای آرام از نور، آدم‌ها و مکان‌ها.",
+  "intro": "An independent visual practice exploring ordinary moments, landscapes and human stories.",
+  "introFa": "نگاهی مستقل به لحظه‌های روزمره، چشم‌اندازها و روایت‌های انسانی.",
+  "heroImage": "/images/blog/the-art-of-looking.svg",
+  "gallery": [
+    "/images/blog/the-art-of-looking.svg",
+    "/images/blog/notes-from-the-street.svg",
+    "/images/blog/between-light-and-memory.svg",
+    "/images/gallery/blue-hour.svg"
+  ],
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years observing"
+    },
+    {
+      "value": "08",
+      "label": "Visual projects"
+    },
+    {
+      "value": "02",
+      "label": "Languages"
+    }
+  ]
+}

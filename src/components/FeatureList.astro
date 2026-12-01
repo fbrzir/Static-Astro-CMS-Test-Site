@@ -1,0 +1,4 @@
+---
+const {items=[]}=Astro.props;
+---
+<ul class="feature-list">{items.map((item,index)=><li><span>0{index+1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ul>

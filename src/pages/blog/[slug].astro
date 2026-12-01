@@ -1,0 +1,7 @@
+---
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+const entries=Object.entries(import.meta.glob("../../content/blog/en/*.md",{eager:true}));
+export function getStaticPaths(){return entries.map(([path,post])=>({params:{slug:path.split("/").pop().replace(/\.md$/,"")},props:{post}}));}
+const {post}=Astro.props; const {Content}=post;
+---
+<ArticleLayout title={post.frontmatter.title} description={post.frontmatter.description} date={post.frontmatter.date} category={post.frontmatter.category} tags={post.frontmatter.tags} cover={post.frontmatter.cover}><Content/></ArticleLayout>
