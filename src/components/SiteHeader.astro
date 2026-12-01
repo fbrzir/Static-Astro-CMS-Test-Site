@@ -2,6 +2,6 @@
 import menus from "../data/menus.json";
 const { lang = "en", active = "" } = Astro.props; const rtl = lang === "fa";
 ---
-<header class="site-header"><div class="header-inner"><a class="brand" href={rtl?"/fa/":"/"} aria-label="Farhad Barzanooni"><img src="/images/icon.webp" alt="" width="48" height="48"/><span><strong>FARHAD BARZANOONI</strong><small>{rtl?"عکاس و هنرمند تجسمی":"PHOTOGRAPHER & VISUAL ARTIST"}</small></span></a>
+<header class="site-header"><div class="header-inner"><a class="brand" href={rtl?"/fa/":"/"} aria-label="Farhad Barzanooni"><img src="/images/icon.webp" alt="" width="48" height="48"/><span><strong>خرررررررررررررررر</strong><small>{rtl?"عکاس و هنرمند تجسمی":"PHOTOGRAPHER & VISUAL ARTIST"}</small></span></a>
 <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
 <nav id="primary-nav" class="primary-nav" aria-label={rtl?"منوی اصلی":"Main navigation"}>{menus.primary.map(item=><a href={rtl?(item.key==="home"?"/fa/":"/fa/"+item.key+"/"):item.url} class:list={{active:active===item.key}}>{rtl?item.labelFa:item.label}</a>)}</nav></div></header>
