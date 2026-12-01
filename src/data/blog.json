@@ -22,7 +22,14 @@
     "memory",
     "street",
     "portrait",
-    "process"
+    "process",
+    "مشاهده",
+    "فرایند",
+    "عکاسی",
+    "خیابان",
+    "خاطره",
+    "نور",
+    "چشم‌انداز"
   ],
   "posts": [
     {
@@ -38,7 +45,8 @@
         "process"
       ],
       "cover": "/images/blog/the-art-of-looking.svg",
-      "readTime": "4 min read"
+      "readTime": "4 min read",
+      "faSlug": "هنر-نگاه-کردن"
     },
     {
       "slug": "notes-from-the-street",
@@ -53,7 +61,8 @@
         "memory"
       ],
       "cover": "/images/blog/notes-from-the-street.svg",
-      "readTime": "5 min read"
+      "readTime": "5 min read",
+      "faSlug": "یادداشت-هایی-از-خیابان"
     },
     {
       "slug": "between-light-and-memory",
@@ -68,7 +77,8 @@
         "memory"
       ],
       "cover": "/images/blog/between-light-and-memory.svg",
-      "readTime": "4 min read"
+      "readTime": "4 min read",
+      "faSlug": "میان-نور-و-خاطره"
     },
     {
       "slug": "the-patience-of-photography",
@@ -83,7 +93,8 @@
         "observation"
       ],
       "cover": "/images/gallery/blue-hour.svg",
-      "readTime": "6 min read"
+      "readTime": "6 min read",
+      "faSlug": "the-patience-of-photography"
     }
   ]
 }
