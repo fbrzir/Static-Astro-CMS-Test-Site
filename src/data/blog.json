@@ -46,7 +46,12 @@
       ],
       "cover": "/images/blog/the-art-of-looking.svg",
       "readTime": "4 min read",
-      "faSlug": "هنر-نگاه-کردن"
+      "faSlug": "هنر-نگاه-کردن",
+      "faTags": [
+        "مشاهده",
+        "فرایند",
+        "عکاسی"
+      ]
     },
     {
       "slug": "notes-from-the-street",
@@ -62,7 +67,12 @@
       ],
       "cover": "/images/blog/notes-from-the-street.svg",
       "readTime": "5 min read",
-      "faSlug": "یادداشت-هایی-از-خیابان"
+      "faSlug": "یادداشت-هایی-از-خیابان",
+      "faTags": [
+        "خیابان",
+        "خاطره",
+        "مستند"
+      ]
     },
     {
       "slug": "between-light-and-memory",
@@ -78,7 +88,12 @@
       ],
       "cover": "/images/blog/between-light-and-memory.svg",
       "readTime": "4 min read",
-      "faSlug": "میان-نور-و-خاطره"
+      "faSlug": "میان-نور-و-خاطره",
+      "faTags": [
+        "نور",
+        "خاطره",
+        "چشم‌انداز"
+      ]
     },
     {
       "slug": "the-patience-of-photography",
@@ -94,7 +109,12 @@
       ],
       "cover": "/images/gallery/blue-hour.svg",
       "readTime": "6 min read",
-      "faSlug": "the-patience-of-photography"
+      "faSlug": "the-patience-of-photography",
+      "faTags": [
+        "فرایند",
+        "مشاهده",
+        "عکاسی"
+      ]
     }
   ]
 }
