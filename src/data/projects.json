@@ -1,0 +1,68 @@
+{
+  "projects": [
+    {
+      "slug": "quiet-landscapes",
+      "title": "Quiet Landscapes",
+      "titleFa": "چشم‌اندازهای آرام",
+      "category": "Photography",
+      "categoryFa": "عکاسی",
+      "year": "2026",
+      "summary": "A study of stillness, distance and natural light.",
+      "summaryFa": "مطالعه‌ای درباره سکون، فاصله و نور طبیعی.",
+      "cover": "/images/blog/the-art-of-looking.svg",
+      "featured": true,
+      "tags": [
+        "landscape",
+        "light"
+      ]
+    },
+    {
+      "slug": "city-fragments",
+      "title": "City Fragments",
+      "titleFa": "تکه‌های شهر",
+      "category": "Documentary",
+      "categoryFa": "مستند",
+      "year": "2025",
+      "summary": "Small encounters from the rhythm of urban life.",
+      "summaryFa": "برخوردهای کوچک از ریتم زندگی شهری.",
+      "cover": "/images/blog/notes-from-the-street.svg",
+      "featured": true,
+      "tags": [
+        "city",
+        "street"
+      ]
+    },
+    {
+      "slug": "the-human-frame",
+      "title": "The Human Frame",
+      "titleFa": "قاب انسانی",
+      "category": "Portraits",
+      "categoryFa": "پرتره",
+      "year": "2025",
+      "summary": "Portraits shaped by trust and natural gestures.",
+      "summaryFa": "پرتره‌هایی شکل‌گرفته از اعتماد و حرکت‌های طبیعی.",
+      "cover": "/images/gallery/portrait-study.svg",
+      "featured": true,
+      "tags": [
+        "portrait",
+        "people"
+      ]
+    },
+    {
+      "slug": "between-seasons",
+      "title": "Between Seasons",
+      "titleFa": "میان فصل‌ها",
+      "category": "Personal",
+      "categoryFa": "شخصی",
+      "year": "2024",
+      "summary": "A visual notebook about memory and time.",
+      "summaryFa": "دفترچه‌ای تصویری درباره خاطره و زمان.",
+      "cover": "/images/blog/between-light-and-memory.svg",
+      "featured": false,
+      "tags": [
+        "memory",
+        "time"
+      ]
+    }
+  ]
+}

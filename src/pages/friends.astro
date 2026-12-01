@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro"; import QuoteCard from "../components/QuoteCard.astro"; import testimonials from "../data/testimonials.json";
+---
+<SiteLayout title="Friends & Collaborators"><section class="page-shell archive-page"><p class="eyebrow">PEOPLE & COLLABORATIONS</p><h1>Good work is rarely made alone.</h1><p class="lead">A collection of fictional testimonials used as CMS test content.</p><div class="quote-grid">{testimonials.map(item=><QuoteCard quote={item.quote} name={item.name} role={item.role}/>)}</div></section></SiteLayout>

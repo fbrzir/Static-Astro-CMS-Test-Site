@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro"; import BlogCard from "../../components/BlogCard.astro"; import SearchPanel from "../../components/SearchPanel.astro"; import {posts,categories} from "../../lib/content";
+---
+<SiteLayout title="Journal | Farhad Barzanooni" active="blog"><section class="page-shell archive-page"><p class="eyebrow">JOURNAL / FIELD NOTES</p><h1>Notes on seeing and making.</h1><p class="lead">Short essays about photography, visual culture, memory and everyday life.</p><SearchPanel/><div class="taxonomy-nav">{categories.map(category=><a href={"/blog/category/"+category.slug+"/"}>{category.name}</a>)}</div><div class="blog-grid blog-grid--archive">{posts.map(post=><BlogCard post={post}/>)}</div></section></SiteLayout>

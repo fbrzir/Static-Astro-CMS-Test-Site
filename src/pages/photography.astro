@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro"; import GalleryGrid from "../components/GalleryGrid.astro"; import home from "../data/home.json";
+---
+<SiteLayout title="Photography | Visual Archive" active="photography"><section class="page-shell archive-page"><p class="eyebrow">SELECTED FRAMES / 2024—2026</p><h1>Photography archive</h1><p class="lead">Landscapes, portraits and documentary fragments collected over time.</p><GalleryGrid images={[...home.gallery,...home.gallery]}/></section></SiteLayout>

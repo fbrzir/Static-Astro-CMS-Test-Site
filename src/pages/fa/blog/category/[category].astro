@@ -1,0 +1,8 @@
+---
+import SiteLayout from "../../../../layouts/SiteLayout.astro";
+import BlogCard from "../../../../components/BlogCard.astro";
+import {categories,posts} from "../../../../lib/content";
+export function getStaticPaths(){return categories.map(category=>({params:{category:category.slug},props:{category,posts}}));}
+const {category,posts:allPosts}=Astro.props;
+---
+<SiteLayout title={category.nameFa} lang="fa" active="blog"><section class="page-shell archive-page"><p class="eyebrow">وبلاگ / دسته‌بندی</p><h1>{category.nameFa}</h1><div class="blog-grid blog-grid--archive">{allPosts.filter(post=>post.category===category.slug).map(post=><BlogCard post={post} lang="fa"/>)}</div></section></SiteLayout>

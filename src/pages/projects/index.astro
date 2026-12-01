@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro"; import ProjectCard from "../../components/ProjectCard.astro"; import {projects} from "../../lib/content";
+---
+<SiteLayout title="Projects | Farhad Barzanooni" active="projects"><section class="page-shell archive-page"><p class="eyebrow">SELECTED WORK / 2024—2026</p><h1>Projects & visual essays</h1><p class="lead">Longer explorations, small experiments and ongoing collections.</p><div class="project-grid project-grid--archive">{projects.map(project=><ProjectCard project={project}/>)}</div></section></SiteLayout>

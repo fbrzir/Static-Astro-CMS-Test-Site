@@ -1,0 +1,4 @@
+---
+const {lang="en"}=Astro.props;
+---
+<form class="newsletter-form" action="#"><label for="newsletter-email">{lang==="fa"?"برای دریافت یادداشت‌ها عضو شوید":"Occasional notes, no noise."}</label><div><input id="newsletter-email" type="email" placeholder={lang==="fa"?"ایمیل شما":"Your email address"} required/><button type="submit">{lang==="fa"?"عضویت":"Subscribe"} ↗</button></div><small>{lang==="fa"?"این فرم صرفاً نمایشی است.":"Demo form only. No data is submitted."}</small></form>

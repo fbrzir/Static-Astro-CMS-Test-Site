@@ -1,0 +1,52 @@
+{
+  "primary": [
+    {
+      "label": "Home",
+      "labelFa": "خانه",
+      "url": "/",
+      "key": "home"
+    },
+    {
+      "label": "Photography",
+      "labelFa": "عکاسی",
+      "url": "/photography/",
+      "key": "photography"
+    },
+    {
+      "label": "Projects",
+      "labelFa": "پروژه‌ها",
+      "url": "/projects/",
+      "key": "projects"
+    },
+    {
+      "label": "Journal",
+      "labelFa": "وبلاگ",
+      "url": "/blog/",
+      "key": "blog"
+    },
+    {
+      "label": "About",
+      "labelFa": "درباره",
+      "url": "/about/",
+      "key": "about"
+    },
+    {
+      "label": "Contact",
+      "labelFa": "تماس",
+      "url": "/contact/",
+      "key": "contact"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Friends",
+      "labelFa": "دوستان",
+      "url": "/friends/"
+    },
+    {
+      "label": "Search",
+      "labelFa": "جست‌وجو",
+      "url": "/search/"
+    }
+  ]
+}

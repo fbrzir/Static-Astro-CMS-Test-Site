@@ -1,0 +1,10 @@
+import blogData from "../data/blog.json";
+import projectsData from "../data/projects.json";
+export const posts = blogData.posts;
+export const categories = blogData.categories;
+export const tags = blogData.tags;
+export const projects = projectsData.projects;
+export const getPost = (slug: string) => posts.find((post) => post.slug === slug);
+export const getProject = (slug: string) => projects.find((project) => project.slug === slug);
+export const postsInCategory = (slug: string) => posts.filter((post) => post.category === slug);
+export const postsWithTag = (tag: string) => posts.filter((post) => post.tags.includes(tag));

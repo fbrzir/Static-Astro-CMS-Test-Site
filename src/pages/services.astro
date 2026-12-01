@@ -1,0 +1,7 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import SectionHeading from "../components/SectionHeading.astro";
+import FeatureList from "../components/FeatureList.astro";
+import services from "../data/services.json";
+---
+<SiteLayout title="Services | Farhad Barzanooni"><section class="page-shell editorial-page"><p class="eyebrow">WAYS TO COLLABORATE</p><h1>Thoughtful images for meaningful stories.</h1><p class="lead">A small selection of services included as editable CMS fixtures. Each service can be renamed, reordered or replaced through the content workflow.</p><SectionHeading eyebrow="WHAT I CAN OFFER" title="Selected services"/><FeatureList items={services.services.map(item=>({title:item.title,text:item.description}))}/></section></SiteLayout>

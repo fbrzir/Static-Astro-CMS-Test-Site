@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../../../layouts/SiteLayout.astro"; import BlogCard from "../../../components/BlogCard.astro"; import SearchPanel from "../../../components/SearchPanel.astro"; import {posts,categories} from "../../../lib/content";
+---
+<SiteLayout title="وبلاگ | فرهاد برزنونی" lang="fa" active="blog"><section class="page-shell archive-page"><p class="eyebrow">یادداشت‌ها و روایت‌ها</p><h1>یادداشت‌هایی درباره دیدن و ساختن.</h1><p class="lead">نوشته‌هایی درباره عکاسی، فرهنگ بصری، خاطره و زندگی روزمره.</p><SearchPanel lang="fa"/><div class="taxonomy-nav">{categories.map(category=><a href={"/fa/blog/category/"+category.slug+"/"}>{category.nameFa}</a>)}</div><div class="blog-grid blog-grid--archive">{posts.map(post=><BlogCard post={post} lang="fa"/>)}</div></section></SiteLayout>

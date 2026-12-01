@@ -1,0 +1,8 @@
+---
+import SiteLayout from "../../../layouts/SiteLayout.astro";
+import BlogCard from "../../../components/BlogCard.astro";
+import {categories,postsInCategory} from "../../../lib/content";
+export function getStaticPaths(){return categories.map(category=>({params:{category:category.slug},props:{category,posts:postsInCategory(category.slug)}}));}
+const {category,posts}=Astro.props;
+---
+<SiteLayout title={"Category: "+category.name} active="blog"><section class="page-shell archive-page"><p class="eyebrow">JOURNAL / CATEGORY</p><h1>{category.name}</h1><div class="blog-grid blog-grid--archive">{posts.map(post=><BlogCard post={post}/>)}</div></section></SiteLayout>

@@ -1,0 +1,4 @@
+---
+const {src,alt="",caption,credit=""}=Astro.props;
+---
+<figure class="image-caption"><img src={src} alt={alt} loading="lazy"/><figcaption><span>{caption}</span>{credit&&<small>{credit}</small>}</figcaption></figure>

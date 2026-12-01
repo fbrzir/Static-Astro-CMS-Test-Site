@@ -1,0 +1,5 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro"; import SectionHeading from "../../components/SectionHeading.astro"; import FeatureList from "../../components/FeatureList.astro";
+const features=[{title:"مشاهده",text:"نگاهی آهسته و دقیق به جزئیات کوچکی که به یک مکان هویت می‌دهند."},{title:"روایت بصری",text:"همراهی تصویر و کلمه، بدون تحمیل یک برداشت قطعی."},{title:"مسیر مستقل",text:"فضایی برای تجربه، همکاری و پروژه‌های شخصی بلندمدت."}];
+---
+<SiteLayout title="درباره | فرهاد برزنونی" lang="fa" active="about"><section class="page-shell editorial-page"><p class="eyebrow">کمی درباره من</p><h1>کسی که پشت قاب ایستاده است.</h1><p class="lead">عکاسی برای من راهی برای توجه‌کردن است. کارهایم میان مشاهده مستند، پرتره و جستارهای تصویری حرکت می‌کنند.</p><img class="wide-art" src="/images/gallery/portrait-study.svg" alt="مطالعه تصویری پرتره"/><SectionHeading lang="fa" eyebrow="جهت‌دهنده مسیر" title="تمرینی بر پایه کنجکاوی"/><FeatureList items={features}/></section></SiteLayout>

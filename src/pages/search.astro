@@ -1,0 +1,5 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro"; import SearchPanel from "../components/SearchPanel.astro"; import {posts,projects} from "../lib/content";
+const q=Astro.url.searchParams.get("q")||""; const matches=[...posts.map(item=>({...item,type:"Journal",url:"/blog/"+item.slug+"/"})),...projects.map(item=>({...item,type:"Project",url:"/projects/"+item.slug+"/"}))].filter(item=>!q||JSON.stringify(item).toLowerCase().includes(q.toLowerCase()));
+---
+<SiteLayout title="Search | Farhad Barzanooni"><section class="page-shell archive-page"><p class="eyebrow">SEARCH THE ARCHIVE</p><h1>Find a story or project.</h1><SearchPanel/><p>{matches.length} results for “{q}”</p><ul class="search-results">{matches.map(item=><li><span>{item.type}</span><a href={item.url}>{item.title}</a></li>)}</ul></section></SiteLayout>

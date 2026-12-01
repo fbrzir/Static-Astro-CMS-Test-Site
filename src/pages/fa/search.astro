@@ -1,0 +1,5 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro"; import SearchPanel from "../../components/SearchPanel.astro"; import {posts} from "../../lib/content";
+const q=Astro.url.searchParams.get("q")||""; const matches=posts.filter(item=>!q||JSON.stringify(item).toLowerCase().includes(q.toLowerCase()));
+---
+<SiteLayout title="جست‌وجو | فرهاد برزنونی" lang="fa"><section class="page-shell archive-page"><p class="eyebrow">جست‌وجو در آرشیو</p><h1>یک روایت یا پروژه پیدا کنید.</h1><SearchPanel lang="fa"/><p>{matches.length} نتیجه برای «{q}»</p><ul class="search-results">{matches.map(item=><li><span>وبلاگ</span><a href={"/fa/blog/"+item.slug+"/"}>{item.titleFa}</a></li>)}</ul></section></SiteLayout>

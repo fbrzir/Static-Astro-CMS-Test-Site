@@ -1,0 +1,9 @@
+---
+import site from "../data/site.json"; import menus from "../data/menus.json";
+const {lang="en"}=Astro.props; const rtl=lang==="fa";
+---
+<footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><img src="/images/icon.webp" alt="" width="54" height="54"/><strong>FARHAD BARZANOONI</strong><p>{rtl?"مجموعه‌ای از عکس‌ها، روایت‌ها و تکه‌هایی از زندگی روزمره.":site.footer.statement}</p><a href="mailto:hello@example.test">hello@example.test</a></div>
+<div><p class="eyebrow">{rtl?"کاوش":"EXPLORE"}</p>{menus.primary.slice(1).map(item=><a href={rtl?"/fa/"+item.key+"/":item.url}>{rtl?item.labelFa:item.label}</a>)}</div>
+<div><p class="eyebrow">{rtl?"بیشتر":"MORE"}</p>{menus.footer.map(item=><a href={item.url}>{rtl?item.labelFa:item.label}</a>)}</div>
+<div><p class="eyebrow">{rtl?"دنبال کنید":"FOLLOW THE JOURNEY"}</p>{site.social.map(item=><a href={item.url}>{item.label} ↗</a>)}</div></div>
+<div class="footer-bottom"><span>© {new Date().getFullYear()} Farhad Barzanooni</span><span>{rtl?"ساخته‌شده برای آزمایش CMS":"BUILT EXCLUSIVELY FOR CMS TESTING"}</span><a href="#top">{rtl?"بازگشت به بالا":"BACK TO TOP ↑"}</a></div></footer>

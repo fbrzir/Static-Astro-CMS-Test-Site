@@ -1,0 +1,34 @@
+{
+  "brand": {
+    "name": "FARHAD BARZANOONI",
+    "subtitle": "PHOTOGRAPHER & VISUAL ARTIST",
+    "description": "A visual journal of photography, art, memory and everyday life.",
+    "logo": "/images/icon.webp",
+    "email": "hello@example.test"
+  },
+  "social": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:hello@example.test"
+    }
+  ],
+  "locales": {
+    "default": "en",
+    "supported": [
+      "en",
+      "fa"
+    ]
+  },
+  "footer": {
+    "statement": "Photographs, stories and fragments of everyday life.",
+    "credit": "MADE WITH CURIOSITY"
+  }
+}

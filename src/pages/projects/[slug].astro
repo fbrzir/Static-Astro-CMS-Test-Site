@@ -1,0 +1,6 @@
+---
+import ProjectLayout from "../../layouts/ProjectLayout.astro"; import {projects} from "../../lib/content";
+export function getStaticPaths(){return projects.map(project=>({params:{slug:project.slug},props:{project}}));}
+const {project}=Astro.props;
+---
+<ProjectLayout project={project}><div class="prose"><p>This project is part of an ongoing visual research practice. The images are arranged as a sequence rather than a definitive statement, leaving room for the viewer to bring their own memories and associations.</p><h2>Approach</h2><p>Field notes, repeated visits and careful editing shape the final selection.</p></div></ProjectLayout>

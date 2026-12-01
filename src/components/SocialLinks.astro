@@ -1,0 +1,4 @@
+---
+import site from "../data/site.json";
+---
+<div class="social-links">{site.social.map(item=><a href={item.url} target={item.url.startsWith("http")?"_blank":undefined} rel={item.url.startsWith("http")?"noopener noreferrer":undefined}>{item.label} ↗</a>)}</div>

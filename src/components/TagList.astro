@@ -1,0 +1,4 @@
+---
+const {tags=[],lang="en"}=Astro.props;
+---
+<div class="tag-list">{tags.map(tag=><a href={lang==="fa"?"/fa/blog/tag/"+encodeURIComponent(tag)+"/":"/blog/tag/"+encodeURIComponent(tag)+"/"}>#{tag}</a>)}</div>

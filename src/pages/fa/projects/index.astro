@@ -1,0 +1,4 @@
+---
+import SiteLayout from "../../../layouts/SiteLayout.astro"; import ProjectCard from "../../../components/ProjectCard.astro"; import {projects} from "../../../lib/content";
+---
+<SiteLayout title="پروژه‌ها | فرهاد برزنونی" lang="fa" active="projects"><section class="page-shell archive-page"><p class="eyebrow">گزیده آثار / ۱۴۰۳—۱۴۰۵</p><h1>پروژه‌ها و جستارهای تصویری</h1><p class="lead">کاوش‌های طولانی‌تر و مجموعه‌هایی که همچنان ادامه دارند.</p><div class="project-grid project-grid--archive">{projects.map(project=><ProjectCard project={project} lang="fa"/>)}</div></section></SiteLayout>
