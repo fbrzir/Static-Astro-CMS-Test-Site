@@ -1,4 +1,4 @@
-[English](README.md)
+[English](README.en.md)
 
 # سایت آزمایشی Static Astro CMS
 
