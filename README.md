@@ -122,3 +122,30 @@ The copied Vazirmatn font is distributed under the SIL Open Font License 1.1; se
 - `cms.config.json` — explicit CMS test collections, locales and media paths.
 
 The page and component list is intentionally broad so the CMS discovery inventory has different file kinds, extensions, route patterns, localized content, and reusable component relationships to inspect.
+
+
+## معرفی فارسی
+
+این مخزن یک وب‌سایت آزمایشی مستقل برای توسعه، اعتبارسنجی و آزمون رگرسیون **Static Astro CMS** است. این پروژه وب‌سایت تولیدی یا جایگزین پرتفولیوی اصلی فرهاد برزنونی نیست.
+
+### کاربرد
+از این سایت برای آزمایش شناسایی صفحات و مسیرها، کامپوننت‌ها، چیدمان‌ها، داده‌های JSON، محتوای Markdown، نوشته‌های وبلاگ، دسته‌ها، برچسب‌ها، منوها، تنظیمات سایت، تصاویر، فونت‌ها، استایل‌ها و اسکریپت‌ها استفاده می‌شود.
+
+### مرزهای مهم
+- این مخزن فقط برای آزمون Static Astro CMS است.
+- تغییرات آن نباید مخزن پرتفولیوی اصلی را تغییر دهند.
+- متن‌ها و پروژه‌های نمونه، محتوای نمایشی هستند.
+- پنل مدیریت یا API نوشتن CMS در سایت نهایی منتشر نمی‌شود؛ استودیوی محلی CMS ابزار توسعه جداگانه است.
+
+### فناوری‌ها و اجرا
+Astro، TypeScript، JSON، Markdown، CSS و Node.js نسخه 22.23.4 یا جدیدتر.
+
+```bash
+npm install
+npm run dev
+npm run check
+npm run build
+npm run preview
+```
+
+چک‌لیست CMS در همین README برای بررسی اتصال، کشف مسیرها و کامپوننت‌ها، ویرایش محتوا و اطمینان از نبود پنل مدیریتی در خروجی production نگهداری می‌شود.
