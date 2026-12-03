@@ -279,8 +279,7 @@ The copied Vazirmatn font is distributed under the SIL Open Font License 1.1; se
 ### Page and route inventory
 
 | Route | Purpose |
-| `/`, `/fa/` | English and Persian homepages |
-| `/`, `/fa/` | English and Persian homepages |
+| --- | --- |
 | `/about/`, `/fa/about/` | Editorial profile pages |
 | `/photography/`, `/fa/photography/` | Image archive and gallery |
 | `/projects/`, `/fa/projects/` | Project collection |
