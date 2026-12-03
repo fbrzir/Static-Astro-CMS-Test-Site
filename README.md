@@ -1,3 +1,5 @@
+[English](README.en.md) | [فارسی](README.fa.md)
+
 # Static Astro CMS Test Site
 
 > **Purpose: CMS testing only.** This repository is a dedicated fixture website for developing, validating, and regression-testing Static Astro CMS. It is not a production website, client deliverable, or replacement for the Farhad Barzanooni portfolio.
